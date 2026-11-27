@@ -1,0 +1,163 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f8;
+    color: #333;
+}
+
+/* Layout */
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #202c45;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: #00a8cc;
+}
+
+/* Área de conteúdo */
+.content-area {
+    display: flex;
+    flex: 1;
+}
+
+/* Barra lateral */
+.sidebar {
+    width: 220px;
+    background-color: #dce3f1;
+    padding: 25px;
+}
+
+.sidebar h3 {
+    margin-bottom: 20px;
+    color: #202c45;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #202c45;
+    font-weight: bold;
+}
+
+.sidebar a:hover {
+    color: #0086a3;
+}
+
+/* Conteúdo principal */
+.main {
+    flex: 1;
+    padding: 40px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.main h2 {
+    color: #202c45;
+    margin-bottom: 20px;
+}
+
+.main p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.main a {
+    color: #0086a3;
+}
+
+/* Página 404 */
+.not-found {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Carregamento */
+.loading {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #202c45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header nav {
+        justify-content: center;
+    }
+
+    .content-area {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .sidebar li {
+        margin-bottom: 0;
+    }
+
+    .main {
+        margin: 10px;
+        padding: 25px;
+    }
+}
